@@ -1,0 +1,2 @@
+[kinoteka] PDOException: SQLSTATE[HY000] [2002] Connection refused in /home/claude/proj/kinoteka/db.php:47
+[kinoteka] PDOException: SQLSTATE[HY000] [2002] Connection refused in /home/claude/proj/kinoteka/db.php:47

